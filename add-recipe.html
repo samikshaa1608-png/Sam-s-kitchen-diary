@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Your Recipe | Sam's Kitchen Diaries</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">Sam's <span>Kitchen Diaries.</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#recipes">Recipes</a>
+        <a href="favorites.html">♡ Favorites</a>
+    </nav>
+    <a href="index.html#recipes" class="nav-btn">Explore Recipes ↗</a>
+</header>
+
+<main class="add-recipe-page">
+
+    <div class="add-recipe-heading">
+        <p class="eyebrow">SHARE YOUR CREATIVITY</p>
+        <h1>Every recipe has a <span>story.</span></h1>
+        <p>Have a special dish? Share your recipe with our kitchen community.</p>
+    </div>
+
+    <form id="recipeForm" class="recipe-form">
+
+        <h2>Recipe Details</h2>
+
+        <label>Recipe Name *</label>
+        <input type="text" id="recipeName" placeholder="e.g. Homemade Chocolate Cake" required>
+
+        <label>Recipe Description *</label>
+        <textarea id="recipeDescription" placeholder="Tell us about your delicious recipe..." required></textarea>
+
+        <label>Food Image URL</label>
+        <input type="url" id="recipeImage" placeholder="https://example.com/food.jpg">
+
+        <div class="form-row">
+            <div>
+                <label>Category *</label>
+                <select id="recipeCategory" required>
+                    <option value="">Select category</option>
+                    <option>Breakfast</option>
+                    <option>Lunch</option>
+                    <option>Dinner</option>
+                    <option>Dessert</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Difficulty *</label>
+                <select id="recipeDifficulty" required>
+                    <option value="">Select difficulty</option>
+                    <option>Easy</option>
+                    <option>Medium</option>
+                    <option>Hard</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div>
+                <label>Preparation Time *</label>
+                <input type="text" id="prepTime" placeholder="10 minutes" required>
+            </div>
+
+            <div>
+                <label>Cooking Time *</label>
+                <input type="text" id="cookTime" placeholder="20 minutes" required>
+            </div>
+        </div>
+
+        <label>Servings *</label>
+        <input type="text" id="servings" placeholder="2 people" required>
+
+        <h2>Ingredients</h2>
+        <p class="form-hint">Add each ingredient with its quantity, one per line.</p>
+
+        <textarea id="ingredients" placeholder="1 cup flour&#10;2 tablespoons sugar&#10;1 cup milk" required></textarea>
+
+        <h2>Cooking Instructions</h2>
+        <p class="form-hint">Write each cooking step on a new line.</p>
+
+        <textarea id="instructions" placeholder="Mix all dry ingredients...&#10;Add milk and stir..." required></textarea>
+
+        <button type="submit" class="submit-recipe-btn">
+            Publish My Recipe ↗
+        </button>
+
+        <p id="formMessage" class="form-message"></p>
+
+    </form>
+</main>
+
+<footer>
+    <h2>Sam's Kitchen Diaries.</h2>
+    <p>Made with ♡ for all food lovers.</p>
+</footer>
+
+<script src="./addrecipe.js"></script>
+
+</body>
+</html>

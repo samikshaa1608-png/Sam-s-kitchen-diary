@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Recipe Suggestions | Sam's Kitchen Diaries</title>
+
+    <link rel="stylesheet" href="ai-suggestions.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="ai-header">
+    <a href="index.html" class="logo">
+        Sam's <span>Kitchen Diaries.</span>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="meal-planner.html">Meal Planner</a>
+        <a href="profile.html">My Profile</a>
+    </nav>
+</header>
+
+<main class="ai-container">
+
+    <section class="ai-hero">
+        <p class="eyebrow">SMART COOKING ASSISTANT</p>
+
+        <h1>What's in your <span>Kitchen?</span></h1>
+
+        <p>
+            Enter the ingredients you have and discover delicious
+            recipes you can prepare.
+        </p>
+    </section>
+
+    <section class="ingredient-box">
+
+        <label for="ingredientsInput">
+            Enter your available ingredients
+        </label>
+
+        <textarea
+            id="ingredientsInput"
+            placeholder="Example: Potato, Onion, Tomato, Cheese..."
+            rows="4"
+        ></textarea>
+
+        <p class="input-hint">
+            Separate ingredients using commas.
+        </p>
+
+        <button id="suggestBtn">
+            ✨ Suggest Recipes
+        </button>
+
+        <p id="suggestionMessage"></p>
+
+    </section>
+
+    <section class="suggestions-section">
+
+        <h2>Your Recipe <span>Suggestions</span></h2>
+
+        <div id="suggestionsContainer" class="suggestions-grid">
+            <p class="empty-message">
+                Your suggested recipes will appear here.
+            </p>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Made with ♡ for all food lovers.</p>
+</footer>
+
+<script type="module" src="ai-suggestions.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+
+/* ==============================
+   MY FAVORITES PAGE
+============================== */
+
+.favorite-link {
+    color: #819579;
+    font-weight: 700;
+}
+
+.favorites-hero {
+    text-align: center;
+    padding: 90px 20px 75px;
+    background: #f1f1e9;
+}
+
+.favorites-hero h1 {
+    font-size: clamp(42px, 5vw, 60px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.favorites-hero h1 span {
+    color: #819579;
+}
+
+.favorites-hero > p:not(.eyebrow) {
+    color: #777d73;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.favorite-count {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: white;
+    border-radius: 30px;
+    color: #526b55;
+    font-size: 13px;
+}
+
+.favorite-count span {
+    font-weight: 700;
+    font-size: 17px;
+    margin-right: 5px;
+}
+
+.favorites-section {
+    padding: 70px 8% 100px;
+    min-height: 450px;
+}
+
+.favorites-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.favorites-heading h2 {
+    font-size: 34px;
+}
+
+.favorites-heading a {
+    color: #526b55;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.favorites-heading a:hover {
+    color: #819579;
+}
+
+.empty-favorites {
+    display: none;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.empty-heart {
+    font-size: 65px;
+    color: #819579;
+    margin-bottom: 15px;
+}
+
+.empty-favorites h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.empty-favorites p {
+    max-width: 400px;
+    margin: 0 auto 25px;
+    color: #777d73;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.empty-favorites .primary-btn {
+    display: inline-block;
+}
+
+@media (max-width: 600px) {
+    .favorites-hero {
+        padding: 65px 20px;
+    }
+
+    .favorites-section {
+        padding: 50px 6%;
+    }
+
+    .favorites-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .favorites-heading h2 {
+        font-size: 29px;
+    }
+}

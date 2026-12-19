@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | Sam's Kitchen Diaries</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f7f5ed;
+        }
+
+        .admin-container {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 25px;
+        }
+
+        .admin-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .admin-header h1 {
+            font-family: 'Playfair Display', serif;
+            color: #303c32;
+        }
+
+        .admin-form {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin-top: 25px;
+        }
+
+        .admin-form input,
+        .admin-form textarea,
+        .admin-form select {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px;
+            margin: 8px 0 16px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font: inherit;
+        }
+
+        .admin-form textarea {
+            min-height: 100px;
+        }
+
+        .admin-form button,
+        .admin-header button,
+        .recipe-item button {
+            background: #52796f;
+            color: white;
+            border: 0;
+            padding: 11px 17px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .recipe-item {
+            background: white;
+            padding: 16px;
+            margin-top: 12px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .recipe-item .delete-btn {
+            background: #a94442;
+        }
+
+        #status {
+            margin-top: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .admin-container {
+                padding: 16px;
+            }
+
+            .admin-form {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html#home" class="logo">
+            Sam's <span>Kitchen Diaries.</span>
+        </a>
+
+        <nav>
+            <a href="index.html#home">Home</a>
+            <a href="index.html#recipes">Recipes</a>
+            <a href="meal-planner.html">Meal Planner</a>
+            <a href="favourite.html">Favorites ♥</a>
+      
+            <a href="profile.html">Profile</a>
+            <a href="login.html">Login</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+
+        <a href="index.html#recipes" class="nav-btn">
+            Explore Recipes ↗
+        </a>
+
+    </header>
+
+
+    <!-- ADMIN DASHBOARD -->
+    <main class="admin-container">
+
+        <header class="admin-header">
+
+            <div>
+                <p class="eyebrow">MANAGE YOUR KITCHEN</p>
+                <h1>Admin Dashboard</h1>
+                <p>Welcome to Sam's Kitchen Diaries</p>
+            </div>
+
+            <button id="logoutBtn">
+                Logout
+            </button>
+
+        </header>
+
+
+        <!-- ADD / EDIT RECIPE FORM -->
+        <section class="admin-form">
+
+            <h2 id="formTitle">Add New Recipe</h2>
+
+            <form id="recipeForm">
+
+                <label for="title">Recipe Name</label>
+
+                <input
+                    id="title"
+                    required
+                    placeholder="e.g. Creamy Pasta"
+                >
+
+
+                <label for="description">Description</label>
+
+                <textarea
+                    id="description"
+                    required
+                    placeholder="Describe your recipe..."
+                ></textarea>
+
+
+                <label for="imageUrl">Image URL</label>
+
+                <input
+                    id="imageUrl"
+                    type="url"
+                    placeholder="https://..."
+                >
+
+
+                <label for="category">Category</label>
+
+                <select id="category" required>
+                    <option value="">Select category</option>
+                    <option>Breakfast</option>
+                    <option>Lunch</option>
+                    <option>Dinner</option>
+                    <option>Dessert</option>
+                    <option>Snacks</option>
+                </select>
+
+
+                <label for="difficulty">Difficulty</label>
+
+                <select id="difficulty">
+                    <option>Easy</option>
+                    <option>Medium</option>
+                    <option>Hard</option>
+                </select>
+
+
+                <label for="prepTime">
+                    Preparation Time (minutes)
+                </label>
+
+                <input
+                    id="prepTime"
+                    type="number"
+                    min="0"
+                    value="10"
+                >
+
+
+                <label for="cookTime">
+                    Cooking Time (minutes)
+                </label>
+
+                <input
+                    id="cookTime"
+                    type="number"
+                    min="0"
+                    value="15"
+                >
+
+
+                <label for="servings">Servings</label>
+
+                <input
+                    id="servings"
+                    type="number"
+                    min="1"
+                    value="2"
+                >
+
+
+                <label for="ingredients">
+                    Ingredients (one per line)
+                </label>
+
+                <textarea
+                    id="ingredients"
+                    required
+                    placeholder="Ingredient 1&#10;Ingredient 2"
+                ></textarea>
+
+
+                <label for="instructions">
+                    Instructions (one step per line)
+                </label>
+
+                <textarea
+                    id="instructions"
+                    required
+                    placeholder="Step 1&#10;Step 2"
+                ></textarea>
+
+
+                <button type="submit" id="saveBtn">
+                    Save Recipe
+                </button>
+
+                <button
+                    type="button"
+                    id="cancelEditBtn"
+                    hidden
+                >
+                    Cancel Edit
+                </button>
+
+            </form>
+
+            <p id="status" role="status"></p>
+
+        </section>
+
+
+        <!-- RECIPE MANAGEMENT -->
+        <section class="admin-recipes">
+
+            <h2>Your Recipes</h2>
+
+            <div id="recipeList">
+                Loading recipes...
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Sam's Kitchen Diaries.</h2>
+
+        <p>Made with ♡ for all food lovers.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="meal-planner.html">Meal Planner</a>
+            <a href="favourite.html">Favorites</a>
+            
+            <a href="profile.html">Profile</a>
+        </div>
+
+        <p>© 2026 Sam's Kitchen Diaries. All rights reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="admin.js"></script>
+
+</body>
+</html>

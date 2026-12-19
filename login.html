@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Sam's Kitchen Diaries</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        .auth-container {
+            max-width: 420px;
+            margin: 65px auto;
+            padding: 30px;
+            background: #fffdf7;
+            border-radius: 18px;
+            box-shadow: 0 5px 25px #00000012;
+        }
+
+        .auth-container h1 {
+            text-align: center;
+            color: #344e41;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .auth-container input {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            padding: 13px;
+            margin: 12px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .auth-container button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 10px;
+            background: #52796f;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        #message {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .switch {
+            text-align: center;
+            margin-top: 18px;
+        }
+
+        .switch a {
+            color: #52796f;
+            cursor: pointer;
+        }
+
+        @media (max-width: 600px) {
+            .auth-container {
+                margin: 35px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html#home" class="logo">
+            Sam's <span>Kitchen Diaries.</span>
+        </a>
+
+        <nav>
+            <a href="index.html#home">Home</a>
+            <a href="index.html#recipes">Recipes</a>
+            <a href="meal-planner.html">Meal Planner</a>
+            <a href="favourite.html">Favorites ♥</a>
+          
+            <a href="profile.html">Profile</a>
+            <a href="login.html">Login</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+
+        <a href="index.html#recipes" class="nav-btn">
+            Explore Recipes ↗
+        </a>
+
+    </header>
+
+
+    <!-- LOGIN / SIGNUP -->
+    <main>
+
+        <div class="auth-container">
+
+            <h1>Sam's Kitchen Diaries</h1>
+
+            <p style="text-align:center">
+                Welcome to our kitchen!
+            </p>
+
+            <form id="authForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    hidden
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Password"
+                    required
+                    minlength="6"
+                >
+
+                <button type="submit" id="submitBtn">
+                    Login
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+            <div class="switch">
+
+                <span id="switchText">New here?</span>
+
+                <a id="toggleMode">
+                    Create Account
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Sam's Kitchen Diaries.</h2>
+
+        <p>Made with ♡ for all food lovers.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="meal-planner.html">Meal Planner</a>
+            <a href="favourite.html">Favorites</a>
+      
+        </div>
+
+        <p>© 2026 Sam's Kitchen Diaries. All rights reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="login.js"></script>
+
+</body>
+</html>
